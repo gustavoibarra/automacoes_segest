@@ -57,7 +57,9 @@
       "Read(//c/Program Files/LibreOffice/program/**)",
       "Bash(\"/c/Program Files/LibreOffice/program/soffice.exe\" --headless --convert-to pdf \"Resumo_Executivo_Equalizacao_01-07-2026_a_29-07-2026.docx\")",
       "Bash(pdftoppm -jpeg -r 100 \"Resumo_Executivo_Equalizacao_01-07-2026_a_29-07-2026.pdf\" page)",
-      "Bash(python -c \"import fitz; print\\('ok'\\)\")"
+      "Bash(python -c \"import fitz; print\\('ok'\\)\")",
+      "Bash(cp \"C:/desenvolvimento/projetos/automacoes_segest/requirements.txt\" \"C:/desenvolvimento/projetos/automações/requirements.txt\")",
+      "Bash(python -m pip install --dry-run -r requirements.txt)"
     ]
   }
 }

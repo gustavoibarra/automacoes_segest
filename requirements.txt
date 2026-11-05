@@ -1,0 +1,76 @@
+# =============================================================================
+# automacoes_segest — dependências consolidadas de todos os sub-projetos
+# (login_pje/, saopje/, projeto_equalizacao/, resumo_executivo_equalizacao/)
+# =============================================================================
+#
+# INSTALAÇÃO
+# ----------
+#   1. Python 3.11 ou superior (testado em 3.12).
+#   2. Crie e ative um ambiente virtual na raiz do repositório (recomendado,
+#      mas não obrigatório):
+#
+#        python -m venv .venv
+#        .venv\Scripts\activate            (Windows/PowerShell ou cmd)
+#        source .venv/bin/activate          (Linux/Mac)
+#
+#   3. Instale todas as dependências Python de uma vez:
+#
+#        pip install -r requirements.txt
+#
+#   4. Baixe o navegador usado pelos robôs de automação (login_pje/ e
+#      saopje/, opção "10" do menu). Passo único por máquina, feito pelo
+#      próprio Playwright — NÃO é um pacote pip e por isso não entra na
+#      lista abaixo:
+#
+#        playwright install chromium
+#
+# USO (a partir da raiz do repositório)
+# --------------------------------------
+#   python main.py         # menu interativo com todas as automações
+#   python main.py 10      # baixa o relatório de processos distribuídos (SAOPJE)
+#   python main.py 20      # atualiza a base consolidada do sistema de equalização
+#   python main.py 30      # gera o relatório TÉCNICO em DOCX
+#   python main.py 31      # gera o resumo executivo (relatório NEGOCIAL) em DOCX
+#   python main.py 40      # abre o dashboard Streamlit
+#
+#   A opção 10 pede CPF/senha e o código MFA diretamente no terminal, no
+#   momento da execução — nenhuma credencial é salva em arquivo, variável de
+#   ambiente ou linha de comando.
+#
+#   Cada sub-projeto também roda isoladamente (cd na pasta dele e use seu
+#   próprio main.py/README) — ver requirements.txt específico de
+#   projeto_equalizacao/ e resumo_executivo_equalizacao/ se quiser instalar
+#   só as dependências daquele módulo.
+#
+# =============================================================================
+# login_pje/ e saopje/  — robôs de automação de navegador (login PJE1G e
+# download do relatório de processos distribuídos no SAOADM)
+# =============================================================================
+playwright>=1.40
+
+# =============================================================================
+# projeto_equalizacao/  — consolidação, dashboard e relatório técnico do
+# Sistema de Equalização
+# =============================================================================
+pandas>=2.0
+numpy>=1.24
+pyarrow>=14.0              # leitura/escrita dos .parquet do banco consolidado
+xlrd>=2.0                   # leitura de classificacao_unidades.xls (formato legado)
+openpyxl>=3.1                # leitura/escrita das planilhas .xlsx (inclui .xlsx export)
+streamlit>=1.32              # dashboard interativo (app.py)
+plotly>=5.18                  # gráficos do dashboard e do relatório técnico DOCX
+kaleido>=0.2.1                 # exporta os gráficos Plotly como PNG para o DOCX
+matplotlib>=3.7                # gráficos do resumo executivo (e fallback do técnico)
+python-docx>=1.1                # geração dos relatórios .docx (técnico e executivo)
+
+# =============================================================================
+# resumo_executivo_equalizacao/  — resumo executivo (relatório negocial) DOCX
+# Usa pandas, numpy, openpyxl, matplotlib e python-docx já listados acima —
+# nenhuma dependência adicional.
+# =============================================================================
+
+# =============================================================================
+# Testes automatizados (projeto_equalizacao/ e resumo_executivo_equalizacao/):
+#   pytest tests/ -q
+# =============================================================================
+pytest>=7.4
