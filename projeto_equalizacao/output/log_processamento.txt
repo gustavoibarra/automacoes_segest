@@ -259,3 +259,36 @@ Registros RESTITUIDO (desconsiderados de todas as analises): 9687
 Unidades permanentes carregadas: 60
 Unidades nao classificadas encontradas: 2
 Planilha Excel consolidada gerada em: C:\desenvolvimento\projetos\automacoes_segest\projeto_equalizacao\output\consolidado_equalizacao.xlsx
+
+===== Execucao em 05/11/2026 13:49:26 =====
+Arquivos processados: 127
+Registros lidos: 66713
+Registros validos apos deduplicacao: 66692
+Duplicidades removidas: 21
+Processos distintos: 47908
+Registros RESTITUIDO (desconsiderados de todas as analises): 10947
+Unidades permanentes carregadas: 60
+Unidades nao classificadas encontradas: 2
+Planilha Excel consolidada gerada em: C:\desenvolvimento\projetos\automacoes_segest\projeto_equalizacao\output\consolidado_equalizacao.xlsx
+
+===== Execucao em 12/11/2026 17:03:24 =====
+Arquivos processados: 134
+Registros lidos: 70324
+Registros validos apos deduplicacao: 70302
+Duplicidades removidas: 22
+Processos distintos: 50304
+Registros RESTITUIDO (desconsiderados de todas as analises): 11554
+Unidades permanentes carregadas: 60
+Unidades nao classificadas encontradas: 2
+Planilha Excel consolidada gerada em: C:\desenvolvimento\projetos\automacoes_segest\projeto_equalizacao\output\consolidado_equalizacao.xlsx
+
+===== Execucao em 26/11/2026 14:01:30 =====
+Arquivos processados: 148
+Registros lidos: 77371
+Registros validos apos deduplicacao: 77347
+Duplicidades removidas: 24
+Processos distintos: 55266
+Registros RESTITUIDO (desconsiderados de todas as analises): 12598
+Unidades permanentes carregadas: 60
+Unidades nao classificadas encontradas: 2
+Planilha Excel consolidada gerada em: C:\desenvolvimento\projetos\automacoes_segest\projeto_equalizacao\output\consolidado_equalizacao.xlsx

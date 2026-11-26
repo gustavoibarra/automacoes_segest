@@ -3011,6 +3011,19 @@
 0001599-34.2026.5.12.0056,UNIDADE_NAO_CLASSIFICADA,Unidade nao classificada: 'NÚCLEO DE JUSTIÇA 4.0 DE COOPERAÇÃO JUDICIÁRIA',processos_16-10-2026.CSV,706
 0000862-31.2026.5.12.0056,UNIDADE_NAO_CLASSIFICADA,Unidade nao classificada: 'NÚCLEO DE JUSTIÇA 4.0 DE COOPERAÇÃO JUDICIÁRIA',processos_16-10-2026.CSV,709
 0001532-06.2025.5.12.0056,UNIDADE_NAO_CLASSIFICADA,Unidade nao classificada: 'NÚCLEO DE JUSTIÇA 4.0 DE COOPERAÇÃO JUDICIÁRIA',processos_16-10-2026.CSV,721
+0000746-19.2026.5.12.0058,UNIDADE_NAO_CLASSIFICADA,Unidade nao classificada: 'NÚCLEO DE JUSTIÇA 4.0 DE COOPERAÇÃO JUDICIÁRIA',processos_19-10-2026.CSV,366
+0000004-02.2026.5.12.4000,UNIDADE_NAO_CLASSIFICADA,Unidade nao classificada: 'NÚCLEO DE JUSTIÇA 4.0 DE COOPERAÇÃO JUDICIÁRIA',processos_20-10-2026.CSV,436
+0000005-84.2026.5.12.4000,UNIDADE_NAO_CLASSIFICADA,Unidade nao classificada: 'NÚCLEO DE JUSTIÇA 4.0 DE COOPERAÇÃO JUDICIÁRIA',processos_20-10-2026.CSV,515
+0000934-97.2026.5.12.0062,UNIDADE_NAO_CLASSIFICADA,Unidade nao classificada: 'NÚCLEO DE JUSTIÇA 4.0 DE COOPERAÇÃO JUDICIÁRIA',processos_21-10-2026.CSV,72
+0000876-06.2025.5.12.0038,UNIDADE_NAO_CLASSIFICADA,Unidade nao classificada: 'NÚCLEO DE JUSTIÇA 4.0 DE COOPERAÇÃO JUDICIÁRIA',processos_21-10-2026.CSV,396
+0001435-60.2025.5.12.0038,UNIDADE_NAO_CLASSIFICADA,Unidade nao classificada: 'NÚCLEO DE JUSTIÇA 4.0 DE COOPERAÇÃO JUDICIÁRIA',processos_22-10-2026.CSV,350
+0002813-23.2025.5.12.0015,UNIDADE_NAO_CLASSIFICADA,Unidade nao classificada: 'NÚCLEO DE JUSTIÇA 4.0 DE COOPERAÇÃO JUDICIÁRIA',processos_23-10-2026.CSV,155
+0000236-38.2026.5.12.0015,UNIDADE_NAO_CLASSIFICADA,Unidade nao classificada: 'NÚCLEO DE JUSTIÇA 4.0 DE COOPERAÇÃO JUDICIÁRIA',processos_23-10-2026.CSV,161
+0000913-39.2026.5.12.0057,UNIDADE_NAO_CLASSIFICADA,Unidade nao classificada: 'NÚCLEO DE JUSTIÇA 4.0 DE COOPERAÇÃO JUDICIÁRIA',processos_27-10-2026.CSV,274
+0002474-22.2026.5.12.0050,UNIDADE_NAO_CLASSIFICADA,Unidade nao classificada: 'NÚCLEO DE JUSTIÇA 4.0 DE COOPERAÇÃO JUDICIÁRIA',processos_05-11-2026.CSV,625
+0000006-69.2026.5.12.4000,UNIDADE_NAO_CLASSIFICADA,Unidade nao classificada: 'NÚCLEO DE JUSTIÇA 4.0 DE COOPERAÇÃO JUDICIÁRIA',processos_17-11-2026.CSV,338
+0001685-02.2026.5.12.0057,UNIDADE_NAO_CLASSIFICADA,Unidade nao classificada: 'NÚCLEO DE JUSTIÇA 4.0 DE COOPERAÇÃO JUDICIÁRIA',processos_19-11-2026.CSV,86
+0001587-64.2026.5.12.0009,UNIDADE_NAO_CLASSIFICADA,Unidade nao classificada: 'NÚCLEO DE JUSTIÇA 4.0 DE COOPERAÇÃO JUDICIÁRIA',processos_23-11-2026.CSV,317
 0001545-91.2026.5.12.0016,MOVIMENTACAO_DUPLICADA_REMOVIDA,"Movimentacao duplicada removida (arquivo original preservado): processo=0001545-91.2026.5.12.0016, indicador=REDISTRIBUICAO, orgao=VARA DO TRABALHO DE FRAIBURGO - TRIAGEM DE EQUALIZACAO",processos_14-07-2026.CSV,208
 0001192-22.2026.5.12.0058,MOVIMENTACAO_DUPLICADA_REMOVIDA,"Movimentacao duplicada removida (arquivo original preservado): processo=0001192-22.2026.5.12.0058, indicador=REDISTRIBUICAO, orgao=3 VARA DO TRABALHO DE BLUMENAU - TRIAGEM DE EQUALIZACAO",processos_16-07-2026.CSV,308
 0001588-28.2026.5.12.0016,MOVIMENTACAO_DUPLICADA_REMOVIDA,"Movimentacao duplicada removida (arquivo original preservado): processo=0001588-28.2026.5.12.0016, indicador=REDISTRIBUICAO, orgao=3 VARA DO TRABALHO DE LAGES",processos_17-07-2026.CSV,408
@@ -3030,9 +3043,15 @@
 0000951-84.2025.5.12.0025,MOVIMENTACAO_DUPLICADA_REMOVIDA,"Movimentacao duplicada removida (arquivo original preservado): processo=0000951-84.2025.5.12.0025, indicador=REDISTRIBUICAO, orgao=NUCLEO DE JUSTICA 4.0 DE COOPERACAO JUDICIARIA",processos_05-10-2026.CSV,508
 0000666-55.2026.5.12.0058,MOVIMENTACAO_DUPLICADA_REMOVIDA,"Movimentacao duplicada removida (arquivo original preservado): processo=0000666-55.2026.5.12.0058, indicador=REDISTRIBUICAO, orgao=NUCLEO DE JUSTICA 4.0 DE COOPERACAO JUDICIARIA",processos_06-10-2026.CSV,108
 0002410-19.2025.5.12.0059,MOVIMENTACAO_DUPLICADA_REMOVIDA,"Movimentacao duplicada removida (arquivo original preservado): processo=0002410-19.2025.5.12.0059, indicador=REDISTRIBUICAO, orgao=NUCLEO DE JUSTICA 4.0 DE COOPERACAO JUDICIARIA",processos_16-10-2026.CSV,208
+0002373-60.2026.5.12.0025,MOVIMENTACAO_DUPLICADA_REMOVIDA,"Movimentacao duplicada removida (arquivo original preservado): processo=0002373-60.2026.5.12.0025, indicador=REDISTRIBUICAO, orgao=VARA DO TRABALHO DE ARARANGUA - TRIAGEM DE EQUALIZACAO",processos_19-10-2026.CSV,208
+0002696-95.2026.5.12.0015,MOVIMENTACAO_DUPLICADA_REMOVIDA,"Movimentacao duplicada removida (arquivo original preservado): processo=0002696-95.2026.5.12.0015, indicador=REDISTRIBUICAO, orgao=2 VARA DO TRABALHO DE TUBARAO",processos_03-11-2026.CSV,308
+0003008-45.2026.5.12.0056,MOVIMENTACAO_DUPLICADA_REMOVIDA,"Movimentacao duplicada removida (arquivo original preservado): processo=0003008-45.2026.5.12.0056, indicador=REDISTRIBUICAO, orgao=VARA DO TRABALHO DE MAFRA - TRIAGEM DE EQUALIZACAO",processos_09-11-2026.CSV,208
+0001948-34.2026.5.12.0057,MOVIMENTACAO_DUPLICADA_REMOVIDA,"Movimentacao duplicada removida (arquivo original preservado): processo=0001948-34.2026.5.12.0057, indicador=REDISTRIBUICAO, orgao=VARA DO TRABALHO DE SAO BENTO DO SUL",processos_13-11-2026.CSV,408
+0003121-96.2026.5.12.0056,MOVIMENTACAO_DUPLICADA_REMOVIDA,"Movimentacao duplicada removida (arquivo original preservado): processo=0003121-96.2026.5.12.0056, indicador=REDISTRIBUICAO, orgao=VARA DO TRABALHO DE SAO BENTO DO SUL - TRIAGEM DE EQUALIZACAO",processos_17-11-2026.CSV,208
 0000001-06.2026.5.12.1039,ORDEM_CRONOLOGICA_AMBIGUA,Processo 0000001-06.2026.5.12.1039 possui movimentos com data identica; ordem definida por arquivo/linha.,processos_19-08-2026.CSV,452
 0000256-66.2013.5.12.0053,ORDEM_CRONOLOGICA_AMBIGUA,Processo 0000256-66.2013.5.12.0053 possui movimentos com data identica; ordem definida por arquivo/linha.,processos_20-08-2026.CSV,336
 0000600-86.2009.5.12.0053,ORDEM_CRONOLOGICA_AMBIGUA,Processo 0000600-86.2009.5.12.0053 possui movimentos com data identica; ordem definida por arquivo/linha.,processos_15-07-2026.CSV,186
+0001241-40.2010.5.12.0053,ORDEM_CRONOLOGICA_AMBIGUA,Processo 0001241-40.2010.5.12.0053 possui movimentos com data identica; ordem definida por arquivo/linha.,processos_16-11-2026.CSV,264
 0001394-49.2026.5.12.0009,ORDEM_CRONOLOGICA_AMBIGUA,Processo 0001394-49.2026.5.12.0009 possui movimentos com data identica; ordem definida por arquivo/linha.,processos_15-08-2026.CSV,69
 0001395-34.2026.5.12.0009,ORDEM_CRONOLOGICA_AMBIGUA,Processo 0001395-34.2026.5.12.0009 possui movimentos com data identica; ordem definida por arquivo/linha.,processos_16-08-2026.CSV,42
 0001396-19.2026.5.12.0009,ORDEM_CRONOLOGICA_AMBIGUA,Processo 0001396-19.2026.5.12.0009 possui movimentos com data identica; ordem definida por arquivo/linha.,processos_16-08-2026.CSV,45
@@ -3199,11 +3218,13 @@
 0002109-73.2026.5.12.0015,ORDEM_CRONOLOGICA_AMBIGUA,Processo 0002109-73.2026.5.12.0015 possui movimentos com data identica; ordem definida por arquivo/linha.,processos_25-08-2026.CSV,438
 0002208-46.2014.5.12.0053,ORDEM_CRONOLOGICA_AMBIGUA,Processo 0002208-46.2014.5.12.0053 possui movimentos com data identica; ordem definida por arquivo/linha.,processos_14-07-2026.CSV,454
 0002434-56.2011.5.12.0053,ORDEM_CRONOLOGICA_AMBIGUA,Processo 0002434-56.2011.5.12.0053 possui movimentos com data identica; ordem definida por arquivo/linha.,processos_14-07-2026.CSV,307
+0002442-67.2010.5.12.0053,ORDEM_CRONOLOGICA_AMBIGUA,Processo 0002442-67.2010.5.12.0053 possui movimentos com data identica; ordem definida por arquivo/linha.,processos_20-10-2026.CSV,412
 0002454-81.2010.5.12.0053,ORDEM_CRONOLOGICA_AMBIGUA,Processo 0002454-81.2010.5.12.0053 possui movimentos com data identica; ordem definida por arquivo/linha.,processos_14-07-2026.CSV,293
 0002576-89.2013.5.12.0053,ORDEM_CRONOLOGICA_AMBIGUA,Processo 0002576-89.2013.5.12.0053 possui movimentos com data identica; ordem definida por arquivo/linha.,processos_30-07-2026.CSV,1365
 0002635-48.2011.5.12.0053,ORDEM_CRONOLOGICA_AMBIGUA,Processo 0002635-48.2011.5.12.0053 possui movimentos com data identica; ordem definida por arquivo/linha.,processos_03-08-2026.CSV,307
 0002672-41.2012.5.12.0053,ORDEM_CRONOLOGICA_AMBIGUA,Processo 0002672-41.2012.5.12.0053 possui movimentos com data identica; ordem definida por arquivo/linha.,processos_15-07-2026.CSV,158
 0003132-62.2011.5.12.0053,ORDEM_CRONOLOGICA_AMBIGUA,Processo 0003132-62.2011.5.12.0053 possui movimentos com data identica; ordem definida por arquivo/linha.,processos_14-07-2026.CSV,283
+0004046-92.2012.5.12.0053,ORDEM_CRONOLOGICA_AMBIGUA,Processo 0004046-92.2012.5.12.0053 possui movimentos com data identica; ordem definida por arquivo/linha.,processos_21-10-2026.CSV,296
 0005161-46.2015.5.12.0053,ORDEM_CRONOLOGICA_AMBIGUA,Processo 0005161-46.2015.5.12.0053 possui movimentos com data identica; ordem definida por arquivo/linha.,processos_04-08-2026.CSV,313
 0114900-95.2008.5.12.0053,ORDEM_CRONOLOGICA_AMBIGUA,Processo 0114900-95.2008.5.12.0053 possui movimentos com data identica; ordem definida por arquivo/linha.,processos_22-07-2026.CSV,288
 0123700-83.2006.5.12.0053,ORDEM_CRONOLOGICA_AMBIGUA,Processo 0123700-83.2006.5.12.0053 possui movimentos com data identica; ordem definida por arquivo/linha.,processos_21-07-2026.CSV,505
@@ -3281,6 +3302,7 @@
 0000053-37.2026.5.12.0025,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_29-07-2026.CSV,1076
 0000053-38.2026.5.12.0057,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,1347
 0000053-88.2026.5.12.0008,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_30-07-2026.CSV,214
+0000054-17.2026.5.12.0059,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_18-11-2026.CSV,181
 0000054-52.2026.5.12.0015,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_31-07-2026.CSV,414
 0000054-60.2025.5.12.0056,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,387
 0000055-11.2026.5.12.0056,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_31-07-2026.CSV,443
@@ -3519,6 +3541,7 @@
 0000234-38.2026.5.12.0025,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,786
 0000235-23.2026.5.12.0025,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,773
 0000235-57.2025.5.12.0025,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_02-10-2026.CSV,298
+0000236-38.2026.5.12.0015,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_23-10-2026.CSV,161
 0000238-08.2026.5.12.0015,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_31-07-2026.CSV,357
 0000238-60.2026.5.12.0030,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_28-07-2026.CSV,1147
 0000239-82.2026.5.12.0050,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_28-07-2026.CSV,1219
@@ -3535,6 +3558,7 @@
 0000248-26.2026.5.12.0056,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,231
 0000248-49.2026.5.12.0016,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_28-07-2026.CSV,894
 0000248-51.2025.5.12.0059,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_28-07-2026.CSV,1596
+0000249-62.2026.5.12.0039,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_21-10-2026.CSV,478
 0000249-89.2026.5.12.0030,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_28-07-2026.CSV,1038
 0000250-50.2026.5.12.0038,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_04-10-2026.CSV,147
 0000250-89.2026.5.12.0025,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_02-10-2026.CSV,315
@@ -3622,6 +3646,7 @@
 0000310-97.2025.5.12.0057,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,1088
 0000311-47.2026.5.12.0025,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,713
 0000311-48.2026.5.12.0057,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,1265
+0000311-70.2020.5.12.0053,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_10-11-2026.CSV,197
 0000312-54.2026.5.12.0050,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_28-07-2026.CSV,1486
 0000313-12.2026.5.12.0059,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_16-10-2026.CSV,502
 0000313-21.2026.5.12.0056,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,1692
@@ -3686,6 +3711,7 @@
 0000354-13.2025.5.12.0059,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_28-07-2026.CSV,1654
 0000354-42.2026.5.12.0038,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_04-10-2026.CSV,165
 0000354-48.2025.5.12.0015,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_08-10-2026.CSV,691
+0000354-60.2026.5.12.0032,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_16-11-2026.CSV,302
 0000355-85.2026.5.12.0051,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_08-10-2026.CSV,465
 0000355-88.2026.5.12.0050,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_28-07-2026.CSV,1323
 0000356-02.2026.5.12.0009,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_04-10-2026.CSV,44
@@ -3696,6 +3722,7 @@
 0000360-21.2026.5.12.0015,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_07-10-2026.CSV,820
 0000360-49.2026.5.12.0038,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,648
 0000360-52.2026.5.12.0037,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_11-08-2026.CSV,213
+0000361-62.2021.5.12.0053,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_16-11-2026.CSV,178
 0000362-96.2025.5.12.0056,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,1673
 0000364-57.2025.5.12.0059,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_28-07-2026.CSV,1516
 0000365-04.2026.5.12.0028,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_28-07-2026.CSV,573
@@ -3814,6 +3841,7 @@
 0000430-37.2025.5.12.0059,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_28-07-2026.CSV,1620
 0000430-38.2026.5.12.0015,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_31-07-2026.CSV,273
 0000430-59.2026.5.12.0008,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_30-07-2026.CSV,123
+0000430-65.2019.5.12.0053,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_19-10-2026.CSV,151
 0000430-71.2026.5.12.0004,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_29-07-2026.CSV,1235
 0000433-08.2026.5.12.0010,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_18-08-2026.CSV,592
 0000433-21.2026.5.12.0038,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,565
@@ -3970,6 +3998,7 @@
 0000548-14.2026.5.12.0015,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_31-07-2026.CSV,267
 0000548-47.2026.5.12.0004,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_30-07-2026.CSV,537
 0000549-70.2026.5.12.0056,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_12-08-2026.CSV,295
+0000550-09.2026.5.12.0039,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_17-11-2026.CSV,861
 0000550-73.2026.5.12.0050,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_28-07-2026.CSV,1436
 0000551-37.2026.5.12.0057,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,1098
 0000551-56.2025.5.12.0062,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_29-07-2026.CSV,324
@@ -4013,6 +4042,7 @@
 0000576-35.2026.5.12.0062,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_02-10-2026.CSV,240
 0000576-37.2026.5.12.0029,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_11-08-2026.CSV,389
 0000576-94.2026.5.12.0010,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_31-07-2026.CSV,1086
+0000577-09.2026.5.12.0001,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_21-10-2026.CSV,568
 0000577-34.2026.5.12.0025,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_02-10-2026.CSV,373
 0000577-64.2026.5.12.0015,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_31-07-2026.CSV,340
 0000577-82.2026.5.12.0009,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,102
@@ -4067,6 +4097,7 @@
 0000617-45.2025.5.12.0059,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_28-07-2026.CSV,1417
 0000618-65.2025.5.12.0015,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_23-09-2026.CSV,161
 0000619-77.2018.5.12.0053,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_16-10-2026.CSV,564
+0000620-08.2026.5.12.0045,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_16-11-2026.CSV,139
 0000622-72.2025.5.12.0025,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_02-10-2026.CSV,1024
 0000625-51.2026.5.12.0038,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,595
 0000625-62.2026.5.12.0002,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_07-07-2026.CSV,100
@@ -4210,6 +4241,7 @@
 0000744-49.2026.5.12.0058,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_06-10-2026.CSV,238
 0000745-34.2026.5.12.0058,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_06-10-2026.CSV,176
 0000745-94.2026.5.12.0038,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_04-10-2026.CSV,146
+0000746-19.2026.5.12.0058,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_19-10-2026.CSV,366
 0000746-51.2026.5.12.0015,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_08-10-2026.CSV,145
 0000748-52.2026.5.12.0037,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_17-07-2026.CSV,1046
 0000748-91.2026.5.12.0024,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_27-08-2026.CSV,56
@@ -4333,6 +4365,7 @@
 0000871-46.2019.5.12.0053,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_23-07-2026.CSV,226
 0000874-70.2025.5.12.0059,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_28-07-2026.CSV,1638
 0000875-24.2026.5.12.0058,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,1137
+0000876-06.2025.5.12.0038,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_21-10-2026.CSV,396
 0000876-11.2026.5.12.0025,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_29-07-2026.CSV,1097
 0000882-04.2026.5.12.0062,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_06-10-2026.CSV,738
 0000885-52.2025.5.12.0010,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_31-07-2026.CSV,1106
@@ -4362,6 +4395,7 @@
 0000910-81.2026.5.12.0058,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,1157
 0000911-63.2025.5.12.0038,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,560
 0000912-82.2025.5.12.0059,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_28-07-2026.CSV,1649
+0000913-39.2026.5.12.0057,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_27-10-2026.CSV,274
 0000914-21.2026.5.12.0058,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,1356
 0000914-52.2025.5.12.0059,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_15-10-2026.CSV,379
 0000915-08.2026.5.12.0025,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_29-07-2026.CSV,1102
@@ -4387,10 +4421,13 @@
 0000927-70.2026.5.12.0009,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_04-10-2026.CSV,107
 0000928-05.2026.5.12.0058,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_06-10-2026.CSV,92
 0000928-42.2025.5.12.0057,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,1190
+0000929-23.2026.5.12.0047,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_18-11-2026.CSV,390
 0000930-40.2026.5.12.0004,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_29-07-2026.CSV,1208
 0000931-93.2025.5.12.0025,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_29-07-2026.CSV,962
+0000933-32.2025.5.12.0003,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_28-10-2026.CSV,295
 0000933-87.2026.5.12.0038,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_04-10-2026.CSV,79
 0000934-56.2026.5.12.0011,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_26-08-2026.CSV,62
+0000934-97.2026.5.12.0062,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_21-10-2026.CSV,72
 0000935-42.2026.5.12.0043,CLASSE_JUDICIAL_DIVERGENTE,"Classes divergentes para o processo 0000935-42.2026.5.12.0043: ['ACAO TRABALHISTA - RITO SUMARIO (ALCADA)', 'ACAO TRABALHISTA - RITO SUMARISSIMO']",processos_08-07-2026.CSV,364
 0000938-49.2026.5.12.0058,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,927
 0000938-61.2026.5.12.0054,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_27-07-2026.CSV,510
@@ -4810,6 +4847,7 @@
 0001398-24.2026.5.12.0062,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_02-10-2026.CSV,168
 0001400-28.2025.5.12.0062,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_30-07-2026.CSV,417
 0001400-59.2026.5.12.0008,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_09-07-2026.CSV,168
+0001401-85.2026.5.12.0059,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_17-11-2026.CSV,374
 0001403-89.2025.5.12.0059,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_16-10-2026.CSV,449
 0001404-40.2025.5.12.0038,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_04-10-2026.CSV,199
 0001405-93.2026.5.12.0004,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_02-07-2026.CSV,353
@@ -4854,6 +4892,7 @@
 0001431-92.2025.5.12.0015,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_23-09-2026.CSV,187
 0001434-05.2026.5.12.0050,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_01-07-2026.CSV,147
 0001434-66.2026.5.12.0062,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_02-10-2026.CSV,109
+0001435-60.2025.5.12.0038,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_22-10-2026.CSV,350
 0001435-95.2026.5.12.0015,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_15-10-2026.CSV,209
 0001435-97.2025.5.12.0058,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_06-10-2026.CSV,227
 0001437-20.2026.5.12.0030,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_09-07-2026.CSV,278
@@ -5062,6 +5101,7 @@
 0001653-57.2025.5.12.0016,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_28-07-2026.CSV,174
 0001654-10.2025.5.12.0059,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_29-07-2026.CSV,551
 0001656-33.2025.5.12.0009,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,148
+0001656-63.2026.5.12.0020,CLASSE_JUDICIAL_DIVERGENTE,"Classes divergentes para o processo 0001656-63.2026.5.12.0020: ['ACAO TRABALHISTA - RITO ORDINARIO', 'ACAO TRABALHISTA - RITO SUMARISSIMO']",processos_13-10-2026.CSV,382
 0001657-62.2025.5.12.0059,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_29-07-2026.CSV,539
 0001657-65.2025.5.12.0058,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_06-10-2026.CSV,236
 0001659-37.2025.5.12.0025,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_02-10-2026.CSV,1027
@@ -5282,6 +5322,7 @@
 0001889-83.2025.5.12.0056,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_29-07-2026.CSV,868
 0001891-49.2025.5.12.0025,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_02-10-2026.CSV,1038
 0001895-72.2025.5.12.0062,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_29-07-2026.CSV,78
+0001895-72.2025.5.12.0062,CLASSE_JUDICIAL_DIVERGENTE,"Classes divergentes para o processo 0001895-72.2025.5.12.0062: ['ACAO TRABALHISTA - RITO ORDINARIO', 'ACAO TRABALHISTA - RITO SUMARISSIMO']",processos_29-07-2026.CSV,78
 0001895-81.2025.5.12.0059,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_16-10-2026.CSV,249
 0001895-86.2025.5.12.0025,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_30-07-2026.CSV,769
 0001896-57.2025.5.12.0062,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_06-10-2026.CSV,321
@@ -5587,6 +5628,7 @@
 0002137-72.2025.5.12.0016,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_28-07-2026.CSV,549
 0002138-16.2025.5.12.0062,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_06-10-2026.CSV,421
 0002138-34.2025.5.12.0056,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_30-07-2026.CSV,1205
+0002138-34.2025.5.12.0056,CLASSE_JUDICIAL_DIVERGENTE,"Classes divergentes para o processo 0002138-34.2025.5.12.0056: ['ACAO TRABALHISTA - RITO ORDINARIO', 'ACAO TRABALHISTA - RITO SUMARISSIMO']",processos_30-07-2026.CSV,1205
 0002138-52.2025.5.12.0050,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_28-07-2026.CSV,1310
 0002140-83.2025.5.12.0062,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,1170
 0002140-97.2025.5.12.0025,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,554
@@ -6182,6 +6224,7 @@
 0002809-83.2025.5.12.0015,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_29-07-2026.CSV,851
 0002810-38.2025.5.12.0025,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_30-07-2026.CSV,1155
 0002811-53.2025.5.12.0015,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_31-07-2026.CSV,732
+0002813-23.2025.5.12.0015,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_23-10-2026.CSV,155
 0002814-79.2025.5.12.0056,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_05-10-2026.CSV,331
 0002824-52.2025.5.12.0015,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_29-07-2026.CSV,751
 0002829-74.2025.5.12.0015,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_31-07-2026.CSV,790
@@ -6337,4 +6380,5 @@
 0003682-39.2025.5.12.0062,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_02-10-2026.CSV,931
 0003685-91.2025.5.12.0062,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_30-07-2026.CSV,1236
 0003703-15.2025.5.12.0062,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_06-10-2026.CSV,292
+0003870-95.2026.5.12.0062,CLASSE_JUDICIAL_DIVERGENTE,"Classes divergentes para o processo 0003870-95.2026.5.12.0062: ['ACAO TRABALHISTA - RITO ORDINARIO', 'ACAO TRABALHISTA - RITO SUMARISSIMO']",processos_12-11-2026.CSV,731
 0140300-43.2005.5.12.0045,PRIMEIRO_MOVIMENTO_NAO_DISTRIBUICAO,Primeiro movimento diferente de distribuicao,processos_01-07-2026.CSV,443
